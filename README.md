@@ -6,9 +6,10 @@ I'm an aspiring event photographer based in Ashdod, Israel.
 
 This is my first practice repository, where I'm learning how to use Claude Code and GitHub.
 
-## What I photograph
+## My photography
 
-- Weddings
-- Bar/bat mitzvahs
-- Birthdays
-- Corporate events
+- **Events** – weddings, bar/bat mitzvahs, birthdays
+- **Corporate events**
+- **Sports**
+- **Nature**
+- **Family**
